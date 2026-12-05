@@ -1,0 +1,9 @@
+data/*.db
+__pycache__/
+*.pyc
+.venv/
+__pycache__/
+data/*.db
+data/cuisines.csv
+data/image_for_cuisines/
+data/data/
